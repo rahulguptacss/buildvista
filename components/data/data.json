@@ -1,0 +1,213 @@
+{
+  "common": {
+    "Header": {
+      "logo_text": "BuildVista",
+      "logo": "/logo/logo.png",
+      "links": [
+        { "name": "Home", "href": "#home" },
+        { "name": "About Us", "href": "#about" },
+        { "name": "Services", "href": "#services" },
+        { "name": "Our Projects", "href": "#projects" },
+        { "name": "Why Choose Us", "href": "#why" },
+        { "name": "Testimonials", "href": "#testimonials" }
+      ],
+      "button_text": "Contact Us",
+      "button_href": "#contact",
+      "menu_open": "Open menu",
+      "menu_close": "Close menu"
+    },
+    "Footer": {
+      "logo_text": "BuildVista",
+      "logo": "/logo/logo.png",
+      "links": [
+        { "name": "Home", "href": "#home" },
+        { "name": "About Us", "href": "#about" },
+        { "name": "Services", "href": "#services" },
+        { "name": "Our Projects", "href": "#projects" },
+        { "name": "Why Choose Us", "href": "#why" },
+        { "name": "Testimonials", "href": "#testimonials" },
+        { "name": "Contact Us", "href": "#contact" }
+      ],
+      "socials": [
+        { "name": "Facebook", "href": "https://facebook.com" },
+        { "name": "Instagram", "href": "https://instagram.com" },
+        { "name": "LinkedIn", "href": "https://linkedin.com" }
+      ],
+      "copyright": "Copyright © 2026. All rights reserved. Powered by",
+      "powered_by": { "name": "Lestow", "href": "https://lestow.com/" }
+    },
+    "BackToTop": { "aria_label": "Back to top" }
+  },
+  "categories": {
+    "Construction": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "title": "Home",
+              "pageName": "Home",
+              "metadata": {
+                "title": "BuildVista | Construction & Architecture",
+                "description": "From concept to completion, BuildVista designs and builds spaces that inspire, endure, and add value."
+              },
+              "components": [
+                { "key": "HeroSection", "component": "Hero" },
+                { "key": "AboutSection", "component": "About" },
+                { "key": "ServicesSection", "component": "Services" },
+                { "key": "ProjectsSection", "component": "Projects" },
+                { "key": "WhySection", "component": "WhyChoose" },
+                { "key": "TestimonialsSection", "component": "Testimonials" },
+                { "key": "ContactSection", "component": "Contact" }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "home",
+              "autoplay_ms": 4500,
+              "prev_aria": "Previous slide",
+              "next_aria": "Next slide",
+              "slides": [
+                {
+                  "eyebrow": "CONSTRUCTION & ARCHITECTURE",
+                  "title": "Planning, Structure, Design, and Build",
+                  "button_text": "Read More",
+                  "button_href": "#about",
+                  "image": "/img/hero-1-c.webp",
+                  "image_alt": "Modern living room with city view"
+                },
+                {
+                  "eyebrow": "FROM DRAWING TO SITE",
+                  "title": "Architecture and Construction That Last",
+                  "button_text": "Read More",
+                  "button_href": "#services",
+                  "image": "/img/hero-2-c.webp",
+                  "image_alt": "Contemporary villa exterior"
+                },
+                {
+                  "eyebrow": "BUILT TO STAND",
+                  "title": "Homes, Offices, and Commercial Structures",
+                  "button_text": "Read More",
+                  "button_href": "#projects",
+                  "image": "/img/hero-3-c.webp",
+                  "image_alt": "Finished modern residence"
+                }
+              ]
+            },
+            "services": {
+              "id": "services",
+              "eyebrow": "Our services",
+              "title": "Architecture and construction, one practice",
+              "subtitle": "We design the building, engineer the structure, manage the site, and hand over a finished project.",
+              "card_href": "#contact",
+              "items": [
+                { "title": "Architectural Design", "image": "/img/service-interior-c.webp", "image_alt": "Architectural interior of a completed building" },
+                { "title": "Structural Planning", "image": "/img/service-lighting-c.webp", "image_alt": "Planned architectural space" },
+                { "title": "Site Management", "image": "/img/service-furnishings-c.webp", "image_alt": "Finished architectural interior" },
+                { "title": "Building Construction", "image": "/img/service-construction-c.webp", "image_alt": "Construction of a modern building" }
+              ]
+            },
+            "about": {
+              "id": "about",
+              "eyebrow": "ABOUT US",
+              "title": "Have a build? Let's plan it",
+              "description": "BuildVista is a construction and architecture studio. We draw the building, run the site, and deliver the structure on a clear program.",
+              "badge_text": "GET IN TOUCH · GET IN TOUCH · GET IN TOUCH · ",
+              "badge_href": "#contact",
+              "image": "/img/about-office-c.webp",
+              "image_alt": "Bright executive office with a city skyline",
+              "secondary_image": "/img/about-living-c.webp",
+              "secondary_image_alt": "Modern living room with marble flooring",
+              "points": [
+                "Concept and architectural drawings",
+                "Structural planning and approvals",
+                "Full building construction"
+              ]
+            },
+            "projects": {
+              "id": "projects",
+              "eyebrow": "OUR PROJECTS",
+              "title": "Our Latest Projects",
+              "subtitle": "Recent houses, offices, and apartment buildings designed and constructed by BuildVista.",
+              "button_text": "View All Projects",
+              "button_href": "#contact",
+              "prev_aria": "Previous project",
+              "next_aria": "Next project",
+              "items": [
+                { "category": "Residential", "title": "Lakeside House", "image": "/img/project-1-c.webp", "image_alt": "Contemporary two-storey house" },
+                { "category": "Architecture", "title": "Garden Villa", "image": "/img/project-2-c.webp", "image_alt": "Architect-designed villa" },
+                { "category": "Commercial", "title": "City Office Block", "image": "/img/project-3-c.webp", "image_alt": "Commercial office building" },
+                { "category": "Construction", "title": "Skyline Apartments", "image": "/img/project-4-c.webp", "image_alt": "Completed apartment building" }
+              ]
+            },
+            "why": {
+              "id": "why",
+              "eyebrow": "WHY CHOOSE US",
+              "title": "Architects and builders on one site",
+              "subtitle": "Drawings, structure, and construction stay with the same team from the first line to handover.",
+              "image": "/img/about-living-c.webp",
+              "image_alt": "Calm living room designed by BuildVista",
+              "items": [
+                { "number": "01", "title": "Site first", "text": "Every drawing starts from the plot, the load, and how the building will be used." },
+                { "number": "02", "title": "One contract", "text": "Architecture and construction stay with the same BuildVista team." },
+                { "number": "03", "title": "Sound structure", "text": "Materials and details are chosen to carry the building for decades." },
+                { "number": "04", "title": "Clear program", "text": "You see the next site milestone before work moves forward." }
+              ]
+            },
+            "testimonials": {
+              "id": "testimonials",
+              "eyebrow": "TESTIMONIALS",
+              "title": "Customer Feedback",
+              "image": "/img/about-living-c.webp",
+              "image_alt": "Interior living and dining space",
+              "autoplay_ms": 3500,
+              "prev_aria": "Previous testimonial",
+              "next_aria": "Next testimonial",
+              "items": [
+                {
+                  "quote": "BuildVista drew our house and built it. The structure, the facade, and the handover all matched the architectural set.",
+                  "name": "Rahul Sharma",
+                  "role": "Homeowner"
+                },
+                {
+                  "quote": "They ran architecture and construction as one job. Site updates were clear, and the office block opened on program.",
+                  "name": "Anika Mehta",
+                  "role": "Developer"
+                },
+                {
+                  "quote": "The apartment building is solid and well detailed. We always knew the next construction milestone.",
+                  "name": "James Carter",
+                  "role": "Property Owner"
+                }
+              ]
+            },
+            "contact": {
+              "id": "contact",
+              "form_eyebrow": "Send us email",
+              "form_title": "Feel free to write",
+              "name_placeholder": "Enter Name",
+              "email_placeholder": "Enter Email",
+              "subject_placeholder": "Enter Subject",
+              "phone_placeholder": "Enter Phone",
+              "message_placeholder": "Enter Message",
+              "submit_text": "SEND MESSAGE",
+              "reset_text": "RESET",
+              "success_message": "Thank you. We have received your message and will get back to you shortly.",
+              "info_eyebrow": "Need any help?",
+              "info_title": "Get in touch with us",
+              "info_text": "Share the plot, the building type, and the timeline. An architect will reply with the next step.",
+              "phone_label": "Have any question?",
+              "phone": "+100000000000",
+              "phone_href": "tel:+100000000000",
+              "email_label": "Write email",
+              "email": "info@xyz.com",
+              "email_href": "mailto:info@xyz.com",
+              "address_label": "Visit anytime",
+              "address": "123 Education Lane, New York, NY 10001"
+            }
+          }
+        }
+      }
+    }
+  }
+}
