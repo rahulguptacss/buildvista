@@ -3,7 +3,7 @@
 import { useRef } from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowUpRight, Sparkle } from "lucide-react";
+import { Sparkle } from "lucide-react";
 import type { AboutSectionData } from "../../types";
 
 const ease = [0.22, 1, 0.36, 1] as const;
@@ -113,16 +113,6 @@ export default function About({ data }: { data: AboutSectionData }) {
                 </motion.li>
               ))}
             </ul>
-          </motion.div>
-
-          <motion.div
-            initial={{ y: -24, opacity: 0 }}
-            whileInView={{ y: 0, opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7, delay: 0.2, ease }}
-            className="absolute right-0 top-16 hidden lg:block"
-          >
-            <ArrowUpRight className="h-14 w-14 text-[#1c2430]" strokeWidth={1.25} />
           </motion.div>
 
           <motion.div

@@ -29,7 +29,14 @@ export default function Header({ data }: { data: HeaderData }) {
 
   const go = (href: string) => {
     setOpen(false);
+    setActive(href);
     const id = href.replace("#", "");
+    if (href.startsWith("#")) {
+      const next = `${window.location.pathname}${href}`;
+      if (`${window.location.pathname}${window.location.hash}` !== next) {
+        window.history.pushState(null, "", next);
+      }
+    }
     window.setTimeout(() => {
       const el = document.getElementById(id);
       if (!el) return;
@@ -37,6 +44,18 @@ export default function Header({ data }: { data: HeaderData }) {
       window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
     }, 60);
   };
+
+  useEffect(() => {
+    const onPop = () => {
+      const hash = window.location.hash;
+      if (!hash) return;
+      const match = data.links.find((link) => link.href === hash) ?? (data.button_href === hash ? { href: hash } : null);
+      if (match) go(hash);
+    };
+    onPop();
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, [data.links, data.button_href]);
 
   return (
     <motion.header
